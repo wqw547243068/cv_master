@@ -22,17 +22,14 @@
 
 ### 方式二：本地静态服务（推荐）
 
-在 `resume-bench` 目录执行：
+在 `cv_master` 主目录执行：
 
 ```bash
-python3 -m http.server 8000
+sh start.sh 
+# python3 -m http.server 8000
 ```
 
-浏览器访问：
-
-```text
-http://localhost:8000/简历大师.html
-```
+浏览器访问：[简历大师](http://localhost:8000/简历大师.html)
 
 首次使用 Word / PDF 解析、OCR 或导出功能时需要联网加载 CDN 依赖。TXT / MD 的文本流程可离线使用。
 

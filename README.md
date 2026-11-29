@@ -6,6 +6,14 @@
 
 ---
 
+效果示例
+- 独立服务：[cv_master](https://wqw547243068.github.io/wqw/demo/cv_master.html)
+- 截图如下
+
+![](demo.jpg)
+
+
+
 ## 快速开始
 
 ### 方式一：直接打开
